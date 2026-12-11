@@ -1,3 +1,4 @@
+<img src="./space.gif" alt="Priyanshu Gupta" width="100%" />
 <h1 align="center">Hi 👋, I'm Priyanshu Gupta</h1>
 
 <p align="center">
